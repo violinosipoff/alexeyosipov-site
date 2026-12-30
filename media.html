@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media &amp; Discography — Alexey Osipov</title>
+  <meta name="description" content="Solo recordings, concert videos, and high-resolution press photography of violinist Alexey Osipov." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="media">
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar"></div></div>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <span class="eyebrow" data-i18n="media.eyebrow">Audio, Video &amp; Press</span>
+          <h1 class="page-title" style="margin-top: 14px;" data-i18n="media.title">Media &amp; Discography</h1>
+        </div>
+        <p class="page-hero__sub" data-i18n="media.subtitle">
+          Solo recordings, chamber performances, and curated press photographs available for concert organizers.
+        </p>
+      </div>
+    </section>
+
+    <!-- Discography -->
+    <section class="section section--tinted">
+      <div class="container album-feature">
+        <a href="https://music.apple.com/us/album/ysa%C3%BFe-6-sonatas-for-solo-violin-op-27-remastering/1756149058" target="_blank" rel="noopener noreferrer" class="album-cover reveal" aria-label="Eugène Ysaÿe — 6 Sonatas for Solo Violin, Op. 27 (Alexey Osipov)">
+          <img src="assets/images/album-ysaye.jpg" alt="Eugène Ysaÿe — 6 Sonatas for Solo Violin, Op. 27 — Alexey Osipov" loading="lazy" />
+        </a>
+
+        <div class="album-details reveal reveal-delay-1">
+          <span class="eyebrow" data-i18n="media.discography_title">Discography</span>
+          <h2 class="section-title" style="margin-top: 14px;" data-i18n="home.album_title">Eugène Ysaÿe — Six Sonatas for Solo Violin</h2>
+          <p class="lead-text" style="margin-top: 16px;" data-i18n="home.album_desc"></p>
+          <div class="album-details__tracks" id="album-tracks"></div>
+          <div class="streaming-row">
+            <a href="https://music.apple.com/us/album/ysa%C3%BFe-6-sonatas-for-solo-violin-op-27-remastering/1756149058" target="_blank" rel="noopener noreferrer" class="btn btn--sapphire" data-i18n="home.listen_apple">Apple Music</a>
+            <a href="https://open.spotify.com/album/0mv28XZRl9pLMIGB2KR0PG?si=S3ROgc66Sdu19gFdR3DQXQ" target="_blank" rel="noopener noreferrer" class="btn btn--outline" data-i18n="home.listen_spotify">Spotify</a>
+            <a href="https://www.youtube.com/channel/UC4cioO3xJvKAoQGrcAzygPQ" target="_blank" rel="noopener noreferrer" class="btn btn--ghost" data-i18n="home.listen_youtube">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Archive -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__left">
+            <span class="eyebrow">YouTube</span>
+            <h2 class="section-title" data-i18n="media.videos_title">Video Archive</h2>
+          </div>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter videos">
+          <button type="button" class="filter-tab is-active" data-video-filter="all" data-i18n="media.filter_all">All Recordings</button>
+          <button type="button" class="filter-tab" data-video-filter="chamber" data-i18n="media.filter_chamber">Chamber &amp; Recital</button>
+          <button type="button" class="filter-tab" data-video-filter="solo" data-i18n="media.filter_solo">Solo Violin</button>
+        </div>
+
+        <div class="video-grid video-grid--three" id="media-videos-grid"></div>
+      </div>
+    </section>
+
+    <!-- Press Photo Gallery -->
+    <section class="section section--tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__left">
+            <span class="eyebrow" data-i18n="media.gallery_eyebrow">Press Kit</span>
+            <h2 class="section-title" data-i18n="media.gallery_title">Photography</h2>
+          </div>
+          <p class="page-hero__sub" data-i18n="media.gallery_sub">
+            Click any portrait to view full screen or download in high resolution for program notes and press.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="press-gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
