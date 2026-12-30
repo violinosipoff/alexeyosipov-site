@@ -407,6 +407,7 @@
             .join('')}</div>
           <p class="lead-text reveal" style="margin-top: 28px; font-size: 0.92rem;">${t.concerts.upcoming_desc}</p>
         `;
+        concertsUpcomingEl.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
       } else {
         concertsUpcomingEl.innerHTML = `
           <div class="season-banner reveal">
